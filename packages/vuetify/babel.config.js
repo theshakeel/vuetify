@@ -46,12 +46,4 @@ module.exports = {
       ],
     },
   },
-}
-
-if (['lib', 'es5'].includes(env)) {
-  module.exports.plugins.push('./build/babel-transform-sass-paths.js')
-}
-
-if (env !== 'lib') {
-  module.exports.plugins.push('@babel/plugin-proposal-object-rest-spread')
-}
+};

@@ -5,8 +5,8 @@
   "author": "John Leider <john@vuetifyjs.com>",
   "version": "2.3.0-beta.1",
   "scripts": {
-    "dev": "cross-env NODE_ENV=development webpack-dev-server --config build/webpack.client.config.js --hot --progress",
-    "build": "rimraf dist && cross-env NODE_ENV=production webpack --config build/webpack.prod.config.js --no-progress --hide-modules && yarn prerender",
+    "dev": "node init && cross-env NODE_ENV=development webpack-dev-server --config build/webpack.client.config.js --hot --progress",
+    "build": "node init && rimraf dist && cross-env NODE_ENV=production webpack --config build/webpack.prod.config.js --no-progress --hide-modules && yarn prerender",
     "debug-build": "rimraf dist && cross-env NODE_ENV=production NODE_OPTIONS=\"--inspect-brk\" webpack --config build/webpack.prod.config.js --no-progress --hide-modules",
     "prerender": "cross-env NODE_ENV=production node build/prerender.js",
     "lint": "eslint --ext .js,.vue,.json src -f codeframe --max-warnings 0",
